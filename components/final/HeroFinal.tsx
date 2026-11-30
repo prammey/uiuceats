@@ -240,7 +240,7 @@ export default function HeroFinal() {
             style={{ "--fit-sm": fitFor(FIT.sm), "--fit-lg": fitFor(FIT.lg), "--fit-xl": fitFor(FIT.xl), "--mascot-phone": MASCOT_PHONE_SIZE, "--mascot-full": MASCOT_SIZE, "--hero-base": HERO_PHONE_BASE, "--hero-big": HERO_PHONE_BIG, "--line-gap": `${HERO_PHONE_LINE_GAP}px`, "--line-size": LINE_PHONE_SIZE } as CSSProperties}
           >
             <p data-keepout="text" className="font-body-f text-[11px] font-bold uppercase tracking-[0.3em] text-white/90 sm:text-xs">
-              ★ University of Illinois · Free food finder ★
+              ★ UIUC Free Food Finder ★
             </p>
             <h1 data-keepout="text" className="mt-6 font-swash text-(length:--hero-base) uppercase leading-[0.95] drop-shadow-[3px_3px_0_#13294b] sm:mt-[calc(1.5rem*var(--fit))] sm:text-[length:calc(4.5rem*var(--fit))] lg:text-[length:calc(6rem*var(--fit))] xl:text-[length:calc(8rem*var(--fit))]">
               <span className="text-(length:--hero-big) sm:text-[1em]">Free</span>{" "}
