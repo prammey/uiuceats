@@ -126,6 +126,29 @@ body {
   transform: translate(-2px, -2px);
   box-shadow: 8px 8px 0 var(--color-brut);
 }
+/* An event that has already ended: dull grey contents with diagonal stripes laid over the
+   whole card, so it reads as no longer active. The background stays solid so the page's
+   checkerboard never shows through. */
+.card-ended {
+  position: relative;
+  background-color: #eeece7;
+}
+.card-ended > * {
+  opacity: 0.45;
+  filter: grayscale(1);
+}
+.card-ended::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    135deg,
+    rgb(120 116 108 / 0.22) 0 8px,
+    transparent 8px 18px
+  );
+}
 /* Presses in while clicked (buttons). */
 .brut-press:active {
   transform: translate(3px, 3px);

@@ -27,12 +27,12 @@ export default function EventCardFinal({ event, now, reportTemplate, spotlight =
   return (
     <article
       id={`card-${event.id}`}
-      // An ended card fades its contents and frame but keeps a solid background: fading the
-      // whole card let the green checkerboard behind it show through on phones.
+      // An ended card is greyed out with diagonal stripes over it (`card-ended` in
+      // globals.css). Its background stays solid so the checkerboard never shows through.
       className={`brut brut-hover b-spotlight-ready group flex flex-col rounded-2xl ${
-        ended ? (event.promoted ? "bg-[#fff0cc]" : "bg-white") : event.promoted ? "bg-b-yellow" : "bg-white"
+        ended ? "card-ended" : event.promoted ? "bg-b-yellow" : "bg-white"
       } ${spotlight ? "b-spotlight" : ""} ${
-        ended ? "border-[#a09c95]! shadow-[6px_6px_0_#a09c95]! [&>*]:opacity-40" : ""
+        ended ? "border-[#a09c95]! shadow-[6px_6px_0_#a09c95]!" : ""
       }`}
     >
       <div className="flex items-stretch border-b-[3px] border-brut">

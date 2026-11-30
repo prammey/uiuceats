@@ -118,5 +118,8 @@ def parse_feed(raw, feed):
 
 
 def in_window(event, now, days=7):
+  # Keeps events that ended earlier today (campus time): the site shows them greyed out as
+  # "Ended" until midnight, so they must survive the hourly refreshes.
+  start_of_today = now.astimezone(CHICAGO).replace(hour=0, minute=0, second=0, microsecond=0)
   horizon = now + timedelta(days=days)
-  return event["end"] >= now and event["start"] <= horizon
+  return event["end"] >= start_of_today and event["start"] <= horizon

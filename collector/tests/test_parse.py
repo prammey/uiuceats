@@ -49,3 +49,15 @@ def test_window_keeps_next_seven_days_only():
   events = _by_id(parse.parse_feed((FIXTURES / "campus.ics").read_bytes(), CAMPUS_FEED))
   assert parse.in_window(events["cal-1001"], now)
   assert not parse.in_window(events["cal-1005"], now)  # already happened
+
+
+def test_window_keeps_events_that_ended_earlier_today():
+  # 1:30 PM on Monday: a noon lunch that ended at 1 PM stays (shown as "Ended"),
+  # last night's event does not.
+  now = datetime(2026, 11, 30, 13, 30, tzinfo=parse.CHICAGO)
+  lunch = {"start": datetime(2026, 11, 30, 12, 0, tzinfo=parse.CHICAGO),
+           "end": datetime(2026, 11, 30, 13, 0, tzinfo=parse.CHICAGO)}
+  last_night = {"start": datetime(2026, 11, 29, 18, 0, tzinfo=parse.CHICAGO),
+                "end": datetime(2026, 11, 29, 20, 0, tzinfo=parse.CHICAGO)}
+  assert parse.in_window(lunch, now)
+  assert not parse.in_window(last_night, now)
