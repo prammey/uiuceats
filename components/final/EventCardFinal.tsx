@@ -27,13 +27,15 @@ export default function EventCardFinal({ event, now, reportTemplate, spotlight =
   return (
     <article
       id={`card-${event.id}`}
-      // An ended card is greyed out with diagonal stripes over it (`card-ended` in
-      // globals.css). Its background stays solid so the checkerboard never shows through.
-      className={`brut brut-hover b-spotlight-ready group flex flex-col rounded-2xl ${
-        ended ? "card-ended" : event.promoted ? "bg-b-yellow" : "bg-white"
+      // An ended card is "dead": greyed out with diagonal stripes (`card-ended` in
+      // globals.css), no hover lift or icon grow, and `inert` so nothing on it reacts to
+      // hover, clicks or keyboard focus. It stays visible, just inactive.
+      className={`brut b-spotlight-ready flex flex-col rounded-2xl ${
+        ended ? "card-ended" : `brut-hover group ${event.promoted ? "bg-b-yellow" : "bg-white"}`
       } ${spotlight ? "b-spotlight" : ""} ${
         ended ? "border-[#a09c95]! shadow-[6px_6px_0_#a09c95]!" : ""
       }`}
+      inert={ended}
     >
       <div className="flex items-stretch border-b-[3px] border-brut">
         <div className="checker-light flex w-20 shrink-0 items-center justify-center rounded-tl-[13px] border-r-[3px] border-brut">

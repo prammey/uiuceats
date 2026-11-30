@@ -51,6 +51,9 @@ export function useWeekView(events: FoodEvent[], picked: string | null, now: Dat
     // Fall back to today if the picked day scrolled out of the 7-day window overnight.
     const selected = picked && days.some((d) => d.key === picked) ? picked : todayKey;
     const nextWithFood = days.find((d) => d.key > selected && (counts[d.key] ?? 0) > 0) ?? null;
-    return { days, todayKey, tomorrowKey, counts, selected, list: byDay[selected] ?? [], upcoming, nextWithFood };
+    // Live events first, ended ("dead") ones after; each group keeps its time order.
+    const dayList = byDay[selected] ?? [];
+    const list = [...dayList.filter((e) => !hasEnded(e, now)), ...dayList.filter((e) => hasEnded(e, now))];
+    return { days, todayKey, tomorrowKey, counts, selected, list, upcoming, nextWithFood };
   }, [events, now, picked]);
 }
