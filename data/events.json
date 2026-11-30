@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T11:00:34.979628-06:00",
+ "generated_at": "2026-11-30T12:00:33.879434-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 18,
+ "count": 19,
  "events": [
   {
    "id": "cal-33565381",
@@ -372,6 +372,28 @@
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33567341?key=200001012000010133567341",
    "also_urls": [],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33567646",
+   "title": "Going Home for the Holidays",
+   "host": "Gender and Sexuality Resource Center; Student Success Inclusion and Belonging",
+   "start": "2026-12-07T12:00:00-06:00",
+   "end": "2026-12-07T13:00:00-06:00",
+   "all_day": false,
+   "location": "GSRC, 616 E. Green Street, Suite 202 (Entrance between McDonalds & Subway, 2nd floor)",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=GSRC%2C%20616%20E.%20Green%20Street%2C%20Suite%20202%20%28Entrance%20between%20McDonalds%20%26%20Subway%2C%202nd%20floor%29%2C%20University%20of%20Illinois%20Urbana-Champaign",
+   "food_text": "Lunch",
+   "evidence": "Join us for Quench, our lunch on us program on Going Home for the Holidays!",
+   "icon": "🥪",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33567646?key=200001012000010133567646",
+   "also_urls": [
+    "https://one.illinois.edu/rsvp?id=492856"
+   ],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
    "promoted": false
