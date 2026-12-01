@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T15:00:32.434407-06:00",
+ "generated_at": "2026-12-01T16:00:35.214898-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 16,
+ "count": 17,
  "events": [
   {
    "id": "one-503252",
@@ -331,6 +331,26 @@
    "icon": "🥤",
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33567416?key=200001012000010133567416",
+   "also_urls": [],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33554778",
+   "title": "Neuroscience Program's Winter Holiday Party",
+   "host": "Neuroscience Program",
+   "start": "2026-12-08T16:00:00-06:00",
+   "end": "2026-12-08T18:00:00-06:00",
+   "all_day": false,
+   "location": "Illini Union's South Lounge",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Illini%20Union%27s%20South%20Lounge%2C%20University%20of%20Illinois%20Urbana-Champaign",
+   "food_text": "Free food",
+   "evidence": "Food and drink will be provided.",
+   "icon": "🍱",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33554778?key=200001012000010133554778",
    "also_urls": [],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
