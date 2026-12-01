@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T10:00:33.124302-06:00",
+ "generated_at": "2026-12-01T12:00:30.714730-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 15,
+ "count": 16,
  "events": [
   {
    "id": "one-503252",
@@ -312,6 +312,26 @@
    "also_urls": [
     "https://one.illinois.edu/rsvp?id=492856"
    ],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33567416",
+   "title": "Food For Thought |  Ink Shower: Contemporary Taiwanese Artists Reimagine Tradition",
+   "host": "Asian American Cultural Center and Krannert Art Museum",
+   "start": "2026-12-08T12:00:00-06:00",
+   "end": "2026-12-08T13:00:00-06:00",
+   "all_day": false,
+   "location": "1210 W. Nevada St., Urbana, IL 61801",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=1210%20W.%20Nevada%20St.%2C%20Urbana%2C%20IL%2061801",
+   "food_text": "Refreshments",
+   "evidence": "Nevada St., Urbana, IL Speaker: Maureen Warren, Curator, Krannert Art Museum Light refreshments will be served.",
+   "icon": "🥤",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33567416?key=200001012000010133567416",
+   "also_urls": [],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
    "promoted": false
