@@ -168,8 +168,8 @@ export function mealPeriod(event: FoodEvent): MealPeriod {
 export function formatDayHeading(key: string, todayKey: string, tomorrowKey: string): string {
   const [year, month, day] = key.split("-").map(Number);
   const long = longDayFormatter.format(new Date(Date.UTC(year, month - 1, day, 18)));
-  if (key === todayKey) return `Today · ${long}`;
-  if (key === tomorrowKey) return `Tomorrow · ${long}`;
+  if (key === todayKey) return `Today: ${long}`;
+  if (key === tomorrowKey) return `Tomorrow: ${long}`;
   return long;
 }
 

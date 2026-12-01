@@ -104,9 +104,6 @@ export default function EventListFinal({ events, generatedAt, reportTemplate }: 
           {formatDayHeading(view.selected, view.todayKey, view.tomorrowKey)}
         </h3>
         <div aria-hidden className="h-[3px] flex-1 bg-brut" />
-        <span className="shrink-0 whitespace-nowrap text-xs font-bold uppercase text-ink-muted">
-          {settling ? "…" : `${view.list.length} ${view.list.length === 1 ? "listing" : "listings"}`}
-        </span>
       </div>
 
       {settling ? (

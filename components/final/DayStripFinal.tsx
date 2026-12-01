@@ -14,7 +14,7 @@ type Props = {
 // page padding, gaps, and borders) so "TODAY" and two-digit dates stay inside it below 390 px.
 export default function DayStripFinal({ days, counts, selected, onSelect }: Props) {
   return (
-    <div role="tablist" aria-label="Pick a day" className="grid grid-cols-7 gap-2 sm:gap-4">
+    <div role="tablist" aria-label="Pick a day" className="grid grid-cols-4 gap-2 sm:grid-cols-7 sm:gap-4">
       {days.map((day) => {
         const active = day.key === selected;
         const count = counts[day.key] ?? 0;
