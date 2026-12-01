@@ -211,17 +211,19 @@ export default function HeroFinal() {
   }
 
   return (
-    <header className="flex border-b-[3px] border-brut">
+    <header className="flex min-h-[calc(100svh-59.5px)] border-b-[3px] border-brut sm:min-h-0">
+      {/* On phones the hero is at least one screen tall (less the 39.5px marquee above and the
+          20px striped band below), its content centred and the bird at the bottom. Tablet and up unchanged. */}
       {/* Awning columns on both sides of the gradient, same width as the checkerboard columns below. */}
       <div aria-hidden className="diag-stripes w-9 shrink-0 border-r-[3px] border-brut sm:w-12 lg:w-[60px]" />
 
-      <div ref={panelRef} className="@container relative min-w-0 flex-1 overflow-hidden bg-linear-to-br from-illini-orange via-[#ff8a3d] to-b-yellow text-white">
+      <div ref={panelRef} className="@container relative flex min-w-0 flex-1 flex-col overflow-hidden sm:block bg-linear-to-br from-illini-orange via-[#ff8a3d] to-b-yellow text-white">
         <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-72 w-72 rounded-full bg-white/20 blur-3xl animate-blob" />
         <div aria-hidden className="pointer-events-none absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-illini-blue/20 blur-3xl animate-blob [animation-delay:-8s]" />
 
         {/* Everything in front of the gradient fades in at once; see `ready`. animate-reveal-late
             shows it after 2 s regardless, so a slow image or blocked script never hides the headline. */}
-        <div className={`animate-reveal-late transition-opacity duration-700 ease-out ${ready ? "opacity-100" : "opacity-0"}`}>
+        <div className={`animate-reveal-late flex flex-1 flex-col transition-opacity duration-700 ease-out sm:block ${ready ? "opacity-100" : "opacity-0"}`}>
           {floaters.map((f, index) => (
             <span
               key={`${f.emoji}-${index}`}
@@ -236,7 +238,7 @@ export default function HeroFinal() {
           ))}
 
           <div
-            className="relative mx-auto max-w-6xl px-4 pb-14 pt-8 [--mascot-size:var(--mascot-phone)] sm:px-8 sm:pb-[calc(97px*var(--fit))] sm:pt-[calc(4rem*var(--fit))] sm:[--fit:var(--fit-sm)] sm:[--mascot-size:var(--mascot-full)] lg:pb-[calc(81px*var(--fit))] lg:pt-[calc(5rem*var(--fit))] lg:[--fit:var(--fit-lg)] xl:[--fit:var(--fit-xl)]"
+            className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 pb-14 pt-8 sm:block sm:w-auto [--mascot-size:var(--mascot-phone)] sm:px-8 sm:pb-[calc(97px*var(--fit))] sm:pt-[calc(4rem*var(--fit))] sm:[--fit:var(--fit-sm)] sm:[--mascot-size:var(--mascot-full)] lg:pb-[calc(81px*var(--fit))] lg:pt-[calc(5rem*var(--fit))] lg:[--fit:var(--fit-lg)] xl:[--fit:var(--fit-xl)]"
             style={{ "--fit-sm": fitFor(FIT.sm), "--fit-lg": fitFor(FIT.lg), "--fit-xl": fitFor(FIT.xl), "--mascot-phone": MASCOT_PHONE_SIZE, "--mascot-full": MASCOT_SIZE, "--hero-base": HERO_PHONE_BASE, "--hero-big": HERO_PHONE_BIG, "--line-gap": `${HERO_PHONE_LINE_GAP}px`, "--line-size": LINE_PHONE_SIZE } as CSSProperties}
           >
             <p data-keepout="text" className="font-body-f text-[11px] font-bold uppercase tracking-[0.3em] text-white/90 sm:text-xs">

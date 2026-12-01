@@ -77,7 +77,7 @@ export default function PageFinal() {
               </a>
             </div>
 
-            <div className="group brut rounded-2xl bg-illini-blue p-6 text-white">
+            <div className="group brut order-first rounded-2xl bg-illini-blue p-6 text-white sm:order-none">
               <h2 className="font-swash text-2xl sm:text-3xl lg:whitespace-nowrap">
                 Want to advertise your event?
                 <span

@@ -38,10 +38,10 @@ export default function EventCardFinal({ event, now, reportTemplate, spotlight =
       inert={ended}
     >
       <div className="flex items-stretch border-b-[3px] border-brut">
-        <div className="checker-light flex w-20 shrink-0 items-center justify-center rounded-tl-[13px] border-r-[3px] border-brut">
+        <div className="checker-light flex w-16 shrink-0 sm:w-20 items-center justify-center rounded-tl-[13px] border-r-[3px] border-brut">
           <span
             aria-hidden
-            className="relative z-10 select-none text-4xl drop-shadow-sm transition duration-300 group-hover:scale-[1.6] group-hover:-rotate-12"
+            className="relative z-10 select-none text-3xl drop-shadow-sm sm:text-4xl transition duration-300 group-hover:scale-[1.6] group-hover:-rotate-12"
           >
             {event.icon}
           </span>
@@ -63,11 +63,11 @@ export default function EventCardFinal({ event, now, reportTemplate, spotlight =
         </div>
       </div>
 
-      <div className="flex-1 p-4 font-body-f [overflow-wrap:anywhere]">
-        <h3 className="font-swash text-2xl leading-tight text-brut">{event.title}</h3>
+      <div className="flex-1 p-3 font-body-f [overflow-wrap:anywhere] sm:p-4">
+        <h3 className="font-swash text-xl leading-tight text-brut sm:text-2xl">{event.title}</h3>
         {event.host && <p className="mt-1 text-sm font-semibold text-ink-muted">{event.host}</p>}
 
-        <dl className="mt-3 space-y-1.5 text-sm">
+        <dl className="mt-2 space-y-1.5 text-[13px] sm:mt-3 sm:text-sm">
           <div className="flex gap-3">
             <dt className="w-12 shrink-0 pt-0.5 text-[11px] font-bold uppercase tracking-wider text-ink-muted">Where</dt>
             <dd>
@@ -114,12 +114,12 @@ export default function EventCardFinal({ event, now, reportTemplate, spotlight =
         </p>
       </div>
 
-      <div className="flex divide-x-[3px] divide-brut border-t-[3px] border-brut font-swash text-base">
+      <div className="flex divide-x-[3px] divide-brut border-t-[3px] border-brut font-swash text-sm sm:text-base">
         <a
           href={event.proof_url}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex-1 rounded-bl-[13px] bg-illini-blue py-2.5 text-center text-white transition-colors hover:bg-orange-bright"
+          className="flex-1 rounded-bl-[13px] bg-illini-blue py-2 sm:py-2.5 text-center text-white transition-colors hover:bg-orange-bright"
         >
           Proof ↗
         </a>
@@ -127,7 +127,7 @@ export default function EventCardFinal({ event, now, reportTemplate, spotlight =
           href={googleCalendarUrl(event)}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex-1 py-2.5 text-center text-brut transition-colors last:rounded-br-[13px] hover:bg-b-yellow"
+          className="flex-1 py-2 sm:py-2.5 text-center text-brut transition-colors last:rounded-br-[13px] hover:bg-b-yellow"
         >
           + Calendar
         </a>
@@ -138,7 +138,7 @@ export default function EventCardFinal({ event, now, reportTemplate, spotlight =
             rel="noopener noreferrer"
             aria-label="Report a problem with this listing"
             title="Report a problem"
-            className="rounded-br-[13px] px-4 py-2.5 text-brut transition-colors hover:bg-orange-bright hover:text-white"
+            className="rounded-br-[13px] px-4 py-2 sm:py-2.5 text-brut transition-colors hover:bg-orange-bright hover:text-white"
           >
             ⚑
           </a>
