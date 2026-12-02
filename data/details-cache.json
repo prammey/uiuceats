@@ -23,10 +23,6 @@
   "calendar": "Counseling Center Events",
   "sponsor": "Global Communications and ISSS"
  },
- "cal-33567241": {
-  "calendar": "EI Clearinghouse Calendar",
-  "sponsor": "Early Intervention Clearinghouse"
- },
  "cal-33567341": {
   "calendar": "Family & Graduate Housing - Event Calendar (Apartments)",
   "sponsor": "Family & Graduate Housing"
@@ -38,6 +34,10 @@
  "cal-33567502": {
   "calendar": "Campus Humanities Calendar",
   "sponsor": "Informatics Programs/Game Studies and Design"
+ },
+ "cal-33567539": {
+  "calendar": "College of Education Events",
+  "sponsor": "Illinois Early Intervention Clearinghouse"
  },
  "cal-33567646": {
   "calendar": "Gender & Sexuality Resource Center",
