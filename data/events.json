@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T09:00:37.352950-06:00",
+ "generated_at": "2026-12-03T10:00:40.618960-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 14,
+ "count": 15,
  "events": [
   {
    "id": "cal-33565507",
@@ -288,6 +288,28 @@
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33566868?key=200001012000010133566868",
    "also_urls": [],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33560785",
+   "title": "WIE Study, Snack, & Succeed!",
+   "host": "Women in Engineering",
+   "start": "2026-12-10T10:00:00-06:00",
+   "end": "2026-12-10T12:50:00-06:00",
+   "all_day": false,
+   "location": "4029 Campus Instructional Facility",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=4029%20Campus%20Instructional%20Facility%2C%20University%20of%20Illinois%20Urbana-Champaign",
+   "food_text": "Snacks",
+   "evidence": "This is a drop-in study session with snacks for the WIE community.",
+   "icon": "☕",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33560785?key=200001012000010133560785",
+   "also_urls": [
+    "https://one.illinois.edu/rsvp?id=494889"
+   ],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
    "promoted": false
