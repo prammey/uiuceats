@@ -1,51 +1,9 @@
 {
- "generated_at": "2026-12-02T19:00:36.709119-06:00",
+ "generated_at": "2026-12-02T21:00:32.643241-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 15,
+ "count": 13,
  "events": [
-  {
-   "id": "cal-33556166",
-   "title": "Food for the Soul: Lunch and Learn",
-   "host": "Bruce D. Nesbitt African American Cultural Center",
-   "start": "2026-12-02T12:00:00-06:00",
-   "end": "2026-12-02T13:00:00-06:00",
-   "all_day": false,
-   "location": "Bruce D. Nesbitt African American Cultural Center",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Bruce%20D.%20Nesbitt%20African%20American%20Cultural%20Center%2C%20University%20of%20Illinois%20Urbana-Champaign",
-   "food_text": "Lunch",
-   "evidence": "It’s part of the Lunch and Learn series, offering students lunch and a one-hour talk on topics relevant to the African Diaspora and its allies.",
-   "icon": "🥪",
-   "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33556166?key=200001012000010133556166",
-   "also_urls": [],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
-  {
-   "id": "cal-33567241",
-   "title": "Annual Open House – Cookies at the Clearinghouse",
-   "host": "Early Intervention Clearinghouse",
-   "start": "2026-12-02T15:30:00-06:00",
-   "end": "2026-12-02T17:30:00-06:00",
-   "all_day": false,
-   "location": "2202 Kirk Dr. Champaign, IL 61820 - Children’s Research Center, Room 20",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=2202%20Kirk%20Dr.%20Champaign%2C%20IL%2061820%20-%20Children%E2%80%99s%20Research%20Center%2C%20Room%2020",
-   "food_text": "Cookies, Hot chocolate",
-   "evidence": "We will have a variety of homemade cookies, hot chocolate and holiday punch.",
-   "icon": "☕",
-   "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33567241?key=200001012000010133567241",
-   "also_urls": [
-    "https://calendars.illinois.edu/detail/6991/33567539?key=200001012000010133567539"
-   ],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
   {
    "id": "cal-33565507",
    "title": "Coffee Across Cultures",
@@ -89,11 +47,11 @@
    "promoted": false
   },
   {
-   "id": "cal-33559269",
+   "id": "cal-33567296",
    "title": "CS CARES Coffee Social",
    "host": "CS CARES Committee",
    "start": "2026-12-03T16:00:00-06:00",
-   "end": "2026-12-03T17:30:00-06:00",
+   "end": "2026-12-03T17:00:00-06:00",
    "all_day": false,
    "location": "4401 Siebel Center",
    "location_hidden": false,
@@ -102,9 +60,9 @@
    "evidence": "Come enjoy coffee, cookies, and good conversation while connecting with members of the CS community!",
    "icon": "☕",
    "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33559269?key=200001012000010133559269",
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33567296?key=200001012000010133567296",
    "also_urls": [
-    "https://calendars.illinois.edu/detail/6991/33567296?key=200001012000010133567296"
+    "https://calendars.illinois.edu/detail/6991/33559269?key=200001012000010133559269"
    ],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
