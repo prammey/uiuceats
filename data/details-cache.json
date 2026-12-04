@@ -1,8 +1,4 @@
 {
- "cal-33539653": {
-  "calendar": "IMMERSE Seminar Series",
-  "sponsor": "IMMERSE Center for Immersive Computing"
- },
  "cal-33554778": {
   "calendar": "Neuroscience Program Seminars",
   "sponsor": "Neuroscience Program"
@@ -14,10 +10,6 @@
  "cal-33556167": {
   "calendar": "Food For The Soul",
   "sponsor": "Bruce D. Nesbitt African American Cultural Center"
- },
- "cal-33559269": {
-  "calendar": "Siebel School CARES Office Hours",
-  "sponsor": "CS CARES Committee"
  },
  "cal-33559270": {
   "calendar": "Siebel School CARES Office Hours",
@@ -39,9 +31,9 @@
   "calendar": "Life of the Department",
   "sponsor": "Department of English"
  },
- "cal-33565507": {
-  "calendar": "Counseling Center Events",
-  "sponsor": "Global Communications and ISSS"
+ "cal-33566868": {
+  "calendar": "Grainger Engineering Library Information Center Calendar",
+  "sponsor": "University Library"
  },
  "cal-33567340": {
   "calendar": "Family & Graduate Housing - Event Calendar (Apartments)",
@@ -74,9 +66,5 @@
  "cal-33567646": {
   "calendar": "Gender & Sexuality Resource Center",
   "sponsor": "Gender and Sexuality Resource Center; Student Success Inclusion and Belonging"
- },
- "cal-33567652": {
-  "calendar": "School of Information Sciences",
-  "sponsor": "Informatics Programs/Game Studies & Design, School of Information Sciences"
  }
 }
