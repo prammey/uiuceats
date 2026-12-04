@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T14:00:30.412457-06:00",
+ "generated_at": "2026-12-04T16:00:29.322750-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 15,
+ "count": 16,
  "events": [
   {
    "id": "one-475605",
@@ -265,7 +265,9 @@
    "icon": "🍱",
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33567413?key=200001012000010133567413",
-   "also_urls": [],
+   "also_urls": [
+    "https://calendars.illinois.edu/detail/1249/33568046?key=200001012000010133568046"
+   ],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
    "promoted": false
@@ -310,6 +312,26 @@
    "also_urls": [],
    "source": "one",
    "source_label": "one.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33567708",
+   "title": "Global Relations Winter Social",
+   "host": "Illinois International | Global Relations",
+   "start": "2026-12-11T16:00:00-06:00",
+   "end": "2026-12-11T17:30:00-06:00",
+   "all_day": false,
+   "location": "University of Illinois Foundation Building | Lillibridge Library Room (303 St Marys Rd, Champaign, IL 61820)",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=University%20of%20Illinois%20Foundation%20Building%20%7C%20Lillibridge%20Library%20Room%20%28303%20St%20Marys%20Rd%2C%20Champaign%2C%20IL%2061820%29",
+   "food_text": "Refreshments",
+   "evidence": "Enjoy seasonal refreshments, meet colleagues, and celebrate another year of international engagement at Illinois.",
+   "icon": "🥤",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33567708?key=200001012000010133567708",
+   "also_urls": [],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
    "promoted": false
   }
  ]
