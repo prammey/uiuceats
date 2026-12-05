@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:00:28.050108-06:00",
+ "generated_at": "2026-12-04T21:00:32.044734-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
  "count": 16,
@@ -22,26 +22,6 @@
    "also_urls": [],
    "source": "one",
    "source_label": "one.illinois.edu",
-   "promoted": false
-  },
-  {
-   "id": "cal-33567341",
-   "title": "Hobby Night: Fleece Blanket Making",
-   "host": "Family & Graduate Housing",
-   "start": "2026-12-04T18:00:00-06:00",
-   "end": "2026-12-04T19:00:00-06:00",
-   "all_day": false,
-   "location": "Orchard Downs Community Center",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Orchard%20Downs%20Community%20Center%2C%20University%20of%20Illinois%20Urbana-Champaign",
-   "food_text": "Sandwiches",
-   "evidence": "Sandwiches from Potbelly and materials will be provided, while supplies last!",
-   "icon": "🥪",
-   "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33567341?key=200001012000010133567341",
-   "also_urls": [],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
    "promoted": false
   },
   {
@@ -141,6 +121,26 @@
    "icon": "☕",
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33564141?key=200001012000010133564141",
+   "also_urls": [],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33566868",
+   "title": "2026 De-Stress Fest",
+   "host": "University Library",
+   "start": "2026-12-10T00:00:00-06:00",
+   "end": "2026-12-11T00:00:00-06:00",
+   "all_day": true,
+   "location": "Main Library, Funk Library, Grainger Engineering Library Information Center, Music and Performing Arts Library",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Main%20Library%2C%20Funk%20Library%2C%20Grainger%20Engineering%20Library%20Information%20Center%2C%20Music%20and%20Performing%20Arts%20Library%2C%20University%20of%20Illinois%20Urbana-Champaign",
+   "food_text": "Snacks",
+   "evidence": "Snacks Schedule (Right outside the IDEA Lab) Snacks will be provided at 2-hour intervals: 12 PM, 2 PM, 4 PM, 6 PM, 8 PM.",
+   "icon": "🍩",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33566868?key=200001012000010133566868",
    "also_urls": [],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
@@ -266,7 +266,7 @@
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33567413?key=200001012000010133567413",
    "also_urls": [
-    "https://calendars.illinois.edu/detail/1249/33568046?key=200001012000010133568046"
+    "https://calendars.illinois.edu/detail/6991/33568046?key=200001012000010133568046"
    ],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
