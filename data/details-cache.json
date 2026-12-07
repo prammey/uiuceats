@@ -7,10 +7,6 @@
   "calendar": "Food For The Soul",
   "sponsor": "Bruce D. Nesbitt African American Cultural Center"
  },
- "cal-33559270": {
-  "calendar": "Siebel School CARES Office Hours",
-  "sponsor": "CS CARES Committee"
- },
  "cal-33560785": {
   "calendar": "Women in Engineering",
   "sponsor": "Women in Engineering"
@@ -26,6 +22,10 @@
  "cal-33566868": {
   "calendar": "Grainger Engineering Library Information Center Calendar",
   "sponsor": "University Library"
+ },
+ "cal-33567297": {
+  "calendar": "Siebel School Events Calendar",
+  "sponsor": "CS CARES Committee"
  },
  "cal-33567340": {
   "calendar": "Family & Graduate Housing - Event Calendar (Apartments)",
