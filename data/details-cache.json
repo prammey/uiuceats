@@ -39,6 +39,10 @@
   "calendar": "MENA Cultural Center Events Calendar",
   "sponsor": "Life Line Bridge Foundation"
  },
+ "cal-33567413": {
+  "calendar": "Latina/Latino Studies Event Calendar",
+  "sponsor": "Department of Latina/Latino Studies"
+ },
  "cal-33567416": {
   "calendar": "Asian American Cultural Center Events",
   "sponsor": "Asian American Cultural Center and Krannert Art Museum"
@@ -50,10 +54,6 @@
  "cal-33567708": {
   "calendar": "Global Relations Calendar",
   "sponsor": "Illinois International | Global Relations"
- },
- "cal-33568046": {
-  "calendar": "Campus Humanities Calendar",
-  "sponsor": "Department of Latina/Latino Studies"
  },
  "cal-33568158": {
   "calendar": "Department of Statistics Event Calendar",
