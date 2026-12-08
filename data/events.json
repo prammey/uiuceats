@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T10:00:31.108562-06:00",
+ "generated_at": "2026-12-08T12:00:49.203312-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 16,
+ "count": 17,
  "events": [
   {
    "id": "cal-33567416",
@@ -327,6 +327,26 @@
    "icon": "🥤",
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33567708?key=200001012000010133567708",
+   "also_urls": [],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33567533",
+   "title": "Beckman Core Facilities Tech Talk",
+   "host": "Beckman Institute for Advanced Science and Technology",
+   "start": "2026-12-15T12:00:00-06:00",
+   "end": "2026-12-15T13:00:00-06:00",
+   "all_day": false,
+   "location": "Arnold O. and Mabel M. Beckman Institute for Advanced Science and Technology",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Arnold%20O.%20and%20Mabel%20M.%20Beckman%20Institute%20for%20Advanced%20Science%20and%20Technology%2C%20University%20of%20Illinois%20Urbana-Champaign",
+   "food_text": "Lunch",
+   "evidence": "Lunch will be served.",
+   "icon": "🥪",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33567533?key=200001012000010133567533",
    "also_urls": [],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
