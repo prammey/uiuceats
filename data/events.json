@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T14:00:27.710990-06:00",
+ "generated_at": "2026-12-10T16:00:36.937581-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 13,
+ "count": 14,
  "events": [
   {
    "id": "cal-33566868",
@@ -267,6 +267,26 @@
    "icon": "🥪",
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/6991/33567533?key=200001012000010133567533",
+   "also_urls": [],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  },
+  {
+   "id": "cal-33559271",
+   "title": "CS CARES Coffee Social",
+   "host": "CS CARES Committee",
+   "start": "2026-12-17T16:00:00-06:00",
+   "end": "2026-12-17T17:30:00-06:00",
+   "all_day": false,
+   "location": "4401 Siebel Center",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=4401%20Siebel%20Center%2C%20University%20of%20Illinois%20Urbana-Champaign",
+   "food_text": "Coffee, Cookies",
+   "evidence": "Come enjoy coffee, cookies, and good conversation while connecting with members of the CS community!",
+   "icon": "☕",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33559271?key=200001012000010133559271",
    "also_urls": [],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
