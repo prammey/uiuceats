@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T03:00:30.367005-06:00",
+ "generated_at": "2026-12-10T05:00:28.933319-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 13,
+ "count": 12,
  "events": [
   {
    "id": "cal-33566868",
@@ -146,26 +146,6 @@
    ],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
-  {
-   "id": "one-505012",
-   "title": "Incoming Exchange Study Party",
-   "host": "Grainger International Programs in Engineering (IPENG)",
-   "start": "2026-12-10T16:00:00-06:00",
-   "end": "2026-12-10T17:00:00-06:00",
-   "all_day": false,
-   "location": "Room on one.illinois.edu (sign in with your NetID)",
-   "location_hidden": true,
-   "maps_url": "",
-   "food_text": "Snacks",
-   "evidence": "Come join us to study and prep for finals with snacks and coloring supplies when you need a break!",
-   "icon": "🍪",
-   "dietary": [],
-   "proof_url": "https://one.illinois.edu/rsvp?id=505012",
-   "also_urls": [],
-   "source": "one",
-   "source_label": "one.illinois.edu",
    "promoted": false
   },
   {
