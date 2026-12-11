@@ -3,18 +3,6 @@
   "calendar": "Siebel School CARES Office Hours",
   "sponsor": "CS CARES Committee"
  },
- "cal-33561615": {
-  "calendar": "Asian American Studies",
-  "sponsor": "Department of Asian American Studies"
- },
- "cal-33566868": {
-  "calendar": "Grainger Engineering Library Information Center Calendar",
-  "sponsor": "University Library"
- },
- "cal-33567413": {
-  "calendar": "Latina/Latino Studies Event Calendar",
-  "sponsor": "Department of Latina/Latino Studies"
- },
  "cal-33567533": {
   "calendar": "Beckman Institute Calendar (internal events only)",
   "sponsor": "Beckman Institute for Advanced Science and Technology"
@@ -22,9 +10,5 @@
  "cal-33567708": {
   "calendar": "Global Relations Calendar",
   "sponsor": "Illinois International | Global Relations"
- },
- "cal-33568158": {
-  "calendar": "Department of Statistics Event Calendar",
-  "sponsor": "Department of Statistics"
  }
 }
