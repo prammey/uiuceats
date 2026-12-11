@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T19:00:29.166394-06:00",
+ "generated_at": "2026-12-10T21:00:33.141214-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 14,
+ "count": 9,
  "events": [
   {
    "id": "cal-33566868",
@@ -25,28 +25,6 @@
    "promoted": false
   },
   {
-   "id": "cal-33560785",
-   "title": "WIE Study, Snack, & Succeed!",
-   "host": "Women in Engineering",
-   "start": "2026-12-10T10:00:00-06:00",
-   "end": "2026-12-10T12:50:00-06:00",
-   "all_day": false,
-   "location": "4029 Campus Instructional Facility",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=4029%20Campus%20Instructional%20Facility%2C%20University%20of%20Illinois%20Urbana-Champaign",
-   "food_text": "Snacks",
-   "evidence": "This is a drop-in study session with snacks for the WIE community.",
-   "icon": "☕",
-   "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33560785?key=200001012000010133560785",
-   "also_urls": [
-    "https://one.illinois.edu/rsvp?id=494889"
-   ],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
-  {
    "id": "cal-33568158",
    "title": "Fall Graduation Reception",
    "host": "Department of Statistics",
@@ -60,27 +38,7 @@
    "evidence": "Stop by to enjoy some light refreshments, celebrate your accomplishments with fellow graduates, and pick up a new Statistics Alumni T-shirt, courtesy of the department.",
    "icon": "🥤",
    "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33568158?key=200001012000010133568158",
-   "also_urls": [],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
-  {
-   "id": "cal-33567431",
-   "title": "Reading Day Recharge!",
-   "host": "Department of Aerospace Engineering & Nuclear, Plasma, and Radiological Engineering",
-   "start": "2026-12-10T13:00:00-06:00",
-   "end": "2026-12-10T15:00:00-06:00",
-   "all_day": false,
-   "location": "Tablot Lab room 103 (Flight Lab)",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Tablot%20Lab%20room%20103%20%28Flight%20Lab%29%2C%20University%20of%20Illinois%20Urbana-Champaign",
-   "food_text": "Cookies",
-   "evidence": "Take a break from studying and join us for some fun, caffeine, cookies, and furry friends!",
-   "icon": "🍪",
-   "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33567431?key=200001012000010133567431",
+   "proof_url": "https://calendars.illinois.edu/detail/1249/33568158?key=200001012000010133568158",
    "also_urls": [],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
@@ -102,48 +60,6 @@
    "dietary": [],
    "proof_url": "https://calendars.illinois.edu/detail/1249/33561615?key=200001012000010133561615",
    "also_urls": [],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
-  {
-   "id": "cal-33567361",
-   "title": "Life Line Bridge Foundation - Social",
-   "host": "Life Line Bridge Foundation",
-   "start": "2026-12-10T15:00:00-06:00",
-   "end": "2026-12-10T17:00:00-06:00",
-   "all_day": false,
-   "location": "Salaam MENA Cultural Center",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Salaam%20MENA%20Cultural%20Center%2C%20University%20of%20Illinois%20Urbana-Champaign",
-   "food_text": "Hot chocolate, Popcorn, Snacks",
-   "evidence": "We will be providing hot chocolate, popcorn and various snacks.",
-   "icon": "🍿",
-   "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33567361?key=200001012000010133567361",
-   "also_urls": [],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
-  {
-   "id": "cal-33559270",
-   "title": "CS CARES Coffee Social",
-   "host": "CS CARES Committee",
-   "start": "2026-12-10T16:00:00-06:00",
-   "end": "2026-12-10T17:30:00-06:00",
-   "all_day": false,
-   "location": "4401 Siebel Center",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=4401%20Siebel%20Center%2C%20University%20of%20Illinois%20Urbana-Champaign",
-   "food_text": "Coffee, Cookies",
-   "evidence": "Come enjoy coffee, cookies, and good conversation while connecting with members of the CS community!",
-   "icon": "☕",
-   "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33559270?key=200001012000010133559270",
-   "also_urls": [
-    "https://calendars.illinois.edu/detail/6991/33567297?key=200001012000010133567297"
-   ],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
    "promoted": false
@@ -182,32 +98,10 @@
    "evidence": "Food will be provided!",
    "icon": "🍱",
    "dietary": [],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33567413?key=200001012000010133567413",
+   "proof_url": "https://calendars.illinois.edu/detail/1249/33567413?key=200001012000010133567413",
    "also_urls": [
-    "https://calendars.illinois.edu/detail/6991/33568046?key=200001012000010133568046"
+    "https://calendars.illinois.edu/detail/1249/33568046?key=200001012000010133568046"
    ],
-   "source": "calendars",
-   "source_label": "calendars.illinois.edu",
-   "promoted": false
-  },
-  {
-   "id": "cal-33567340",
-   "title": "Dinner & Dialogue",
-   "host": "Family & Graduate Housing",
-   "start": "2026-12-10T18:00:00-06:00",
-   "end": "2026-12-10T19:00:00-06:00",
-   "all_day": false,
-   "location": "Orchard Downs Community Center",
-   "location_hidden": false,
-   "maps_url": "https://www.google.com/maps/search/?api=1&query=Orchard%20Downs%20Community%20Center%2C%20University%20of%20Illinois%20Urbana-Champaign",
-   "food_text": "Dinner",
-   "evidence": "Join us each month for Dinner & Dialogue!",
-   "icon": "🍲",
-   "dietary": [
-    "vegetarian"
-   ],
-   "proof_url": "https://calendars.illinois.edu/detail/6991/33567340?key=200001012000010133567340",
-   "also_urls": [],
    "source": "calendars",
    "source_label": "calendars.illinois.edu",
    "promoted": false
