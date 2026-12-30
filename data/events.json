@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-30T11:00:54.570287-06:00",
+ "generated_at": "2026-12-30T12:00:43.802398-06:00",
  "timezone": "America/Chicago",
  "window_days": 7,
- "count": 0,
- "events": []
+ "count": 1,
+ "events": [
+  {
+   "id": "cal-33567549",
+   "title": "Break Program Series: Cozy Crafts & Soup",
+   "host": "International Education, Family & Graduate Student Housing, Global Education and Training & Intensive English Institute",
+   "start": "2027-01-06T12:00:00-06:00",
+   "end": "2027-01-06T15:00:00-06:00",
+   "all_day": false,
+   "location": "Orchard Downs Community Center - 510 W. George Huff Dr., Urbana IL",
+   "location_hidden": false,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Orchard%20Downs%20Community%20Center%20-%20510%20W.%20George%20Huff%20Dr.%2C%20Urbana%20IL",
+   "food_text": "Lunch",
+   "evidence": "Lunch is provided on a first come, first serve basis.",
+   "icon": "🥪",
+   "dietary": [],
+   "proof_url": "https://calendars.illinois.edu/detail/6991/33567549?key=200001012000010133567549",
+   "also_urls": [
+    "https://calendars.illinois.edu/detail/6991/33568364?key=200001012000010133568364"
+   ],
+   "source": "calendars",
+   "source_label": "calendars.illinois.edu",
+   "promoted": false
+  }
+ ]
 }
